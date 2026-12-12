@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" version="1.1">
+<title>会员空间平台 · 上线开放日 / 对折卡外页 (297 × 210 mm)</title>
+<desc>Unfolded 297 × 210 mm, fold at 148.5 mm. Trim artwork; the production PDF carries 3 mm bleed. Colours are RGB preview tokens; output uses DeviceCMYK.</desc>
+<style>
+@font-face{font-family:'NotoSC';src:url('../assets/fonts/NotoSansSC-Regular.ttf');}
+@font-face{font-family:'NotoSCB';src:url('../assets/fonts/NotoSansSC-Bold.ttf');}
+text{font-family:'NotoSC','Noto Sans SC',sans-serif;}
+text.b{font-family:'NotoSCB','Noto Sans SC',sans-serif;}
+</style>
+<defs>
+<linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1F2A44"/>
+<stop offset="1" stop-color="#12192A"/>
+</linearGradient>
+<linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F6F0E4"/>
+<stop offset="1" stop-color="#E8DCC8"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="297" height="210" fill="url(#navy)"/>
+<g id="back-cover">
+<circle cx="18.000" cy="20.000" r="3.200" fill="none" stroke="#E8DCC8" stroke-width="0.388"/>
+<circle cx="18.000" cy="20.000" r="0.650" fill="#E4572E" stroke="#E4572E" stroke-width="0.000"/>
+<text x="24.000" y="21.000" font-size="3.175" fill="#E8DCC8" letter-spacing="0.318">会员空间平台</text>
+<circle cx="22.000" cy="164.000" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="22.000" cy="168.200" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="22.000" cy="172.400" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="22.000" cy="176.600" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="22.000" cy="180.800" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="26.200" cy="164.000" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="26.200" cy="168.200" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="26.200" cy="172.400" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="26.200" cy="176.600" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="26.200" cy="180.800" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="30.400" cy="164.000" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="30.400" cy="168.200" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="30.400" cy="172.400" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="30.400" cy="176.600" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="30.400" cy="180.800" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="34.600" cy="164.000" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="34.600" cy="168.200" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="34.600" cy="172.400" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="34.600" cy="176.600" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="34.600" cy="180.800" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="38.800" cy="164.000" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="38.800" cy="168.200" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="38.800" cy="172.400" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="38.800" cy="176.600" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="38.800" cy="180.800" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="43.000" cy="164.000" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="43.000" cy="168.200" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="43.000" cy="172.400" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="43.000" cy="176.600" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<circle cx="43.000" cy="180.800" r="0.500" fill="#4B5161" stroke="#4B5161" stroke-width="0.000"/>
+<text x="18.000" y="186.000" font-size="2.469" fill="#E8DCC8" letter-spacing="0.593">OPEN DAY</text>
+<text x="18.000" y="192.000" font-size="2.293" fill="#E8DCC8" letter-spacing="0.413" fill-opacity="0.8">INVITATION · 2026</text>
+</g>
+<g id="front-cover" transform="translate(148.5,0)">
+<circle cx="103.500" cy="60.000" r="62.000" fill="none" stroke="#333C51" stroke-width="0.318"/>
+<circle cx="103.500" cy="60.000" r="48.000" fill="none" stroke="#41485A" stroke-width="0.176"/>
+<circle cx="103.500" cy="60.000" r="34.000" fill="none" stroke="#333C51" stroke-width="0.847"/>
+<circle cx="103.500" cy="60.000" r="22.000" fill="none" stroke="#41485A" stroke-width="0.176"/>
+<path d="M 59.997 80.286 L 60.732 81.792 L 61.518 83.271 L 62.356 84.722 L 63.244 86.143 L 64.181 87.532 L 65.165 88.887 L 66.197 90.207 L 67.274 91.491 L 68.395 92.736 L 69.559 93.941 L 70.764 95.105 L 72.009 96.226 L 73.293 97.303 L 74.613 98.335 L 75.968 99.319 L 77.357 100.256 L 78.778 101.144 L 80.229 101.982 L 81.708 102.768 L 83.214 103.503 L 84.745 104.184 L 86.298 104.812 L 87.873 105.385 L 89.466 105.903 L 91.077 106.364 L 92.702 106.770 L 94.341 107.118 L 95.991 107.409 L 97.650 107.642 L 99.317 107.817 L 100.988 107.934 L 102.662 107.993 L 104.338 107.993 L 106.012 107.934 L 107.683 107.817 L 109.350 107.642 L 111.009 107.409 L 112.659 107.118 L 114.298 106.770 L 115.923 106.364 L 117.534 105.903 L 119.127 105.385 L 120.702 104.812 L 122.255 104.184 L 123.786 103.503 L 125.292 102.768 L 126.771 101.982 L 128.222 101.144 L 129.643 100.256 L 131.032 99.319 L 132.387 98.335 L 133.707 97.303 L 134.991 96.226 L 136.236 95.105 L 137.441 93.941 L 138.605 92.736 L 139.726 91.491" fill="none" stroke="#E4572E" stroke-width="0.529"/>
+<text x="17.500" y="20.000" font-size="2.646" fill="#E8DCC8" letter-spacing="0.476" fill-opacity="0.8">INVITATION · 2026</text>
+<text x="17.500" y="38.000" font-size="4.586" fill="#E8DCC8" letter-spacing="0.550">会员空间平台</text>
+<line x1="17.500" y1="44.000" x2="47.500" y2="44.000" stroke="#E4572E" stroke-width="0.494"/>
+<text x="17.500" y="72.000" font-size="16.228" fill="#E8DCC8" font-weight="700" letter-spacing="0.162">上线开放日</text>
+<text x="17.500" y="90.000" font-size="6.350" fill="#E4572E" font-weight="700" letter-spacing="1.651">OPEN DAY</text>
+<text x="17.500" y="102.000" font-size="3.351" fill="#E8DCC8" letter-spacing="0.067" fill-opacity="0.52">从场地运营，到产业资源连接</text>
+<line x1="17.500" y1="107.000" x2="101.500" y2="107.000" stroke="#E8DCC8" stroke-width="0.141" fill-opacity="0.4" stroke-opacity="0.4"/>
+<text x="17.500" y="128.000" font-size="4.057" fill="#E8DCC8" letter-spacing="0.081">2026 年 12 月 20 日 14:00</text>
+<text x="17.500" y="137.000" font-size="2.999" fill="#E8DCC8" letter-spacing="0.060" fill-opacity="0.58">示例城市 · 示例场地（占位）</text>
+<text x="17.500" y="184.000" font-size="2.469" fill="#E8DCC8" letter-spacing="0.148" fill-opacity="0.55">凭邀请函入场 · 预留席位</text>
+</g>
+<g id="fold-guide" opacity="0.35"><line x1="148.500" y1="210.000" x2="148.500" y2="0.000" stroke="#E8DCC8" stroke-width="0.176" stroke-dasharray="2 2"/></g>
+</svg>

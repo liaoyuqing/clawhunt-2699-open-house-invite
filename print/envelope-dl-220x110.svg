@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="220mm" height="110mm" viewBox="0 0 220 110" version="1.1">
+<title>会员空间平台 · 上线开放日 / DL 信封 (220 × 110 mm)</title>
+<desc>DL 220 × 110 mm trim artwork. Production PDF page is 226 × 116 mm with 3 mm bleed and a DeviceCMYK raster/vector mix.</desc>
+<style>
+@font-face{font-family:'NotoSC';src:url('../assets/fonts/NotoSansSC-Regular.ttf');}
+@font-face{font-family:'NotoSCB';src:url('../assets/fonts/NotoSansSC-Bold.ttf');}
+text{font-family:'NotoSC','Noto Sans SC',sans-serif;}
+text.b{font-family:'NotoSCB','Noto Sans SC',sans-serif;}
+</style>
+<defs>
+<linearGradient id="navy" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1F2A44"/>
+<stop offset="1" stop-color="#12192A"/>
+</linearGradient>
+<linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F6F0E4"/>
+<stop offset="1" stop-color="#E8DCC8"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="220" height="110" fill="url(#cream)"/>
+<circle cx="232.000" cy="18.000" r="58.000" fill="none" stroke="#D4CABB" stroke-width="0.247"/>
+<circle cx="232.000" cy="18.000" r="44.000" fill="none" stroke="#CCC3B6" stroke-width="0.176"/>
+<circle cx="232.000" cy="18.000" r="30.000" fill="none" stroke="#D6CCBC" stroke-width="0.706"/>
+<path d="M 181.771 -11.000 A 58 58 0 0 1 221.928 75.119" fill="none" stroke="#E4572E" stroke-width="0.353" opacity="0.45"/>
+<line x1="8.000" y1="8.000" x2="212.000" y2="8.000" stroke="#D0C7B8" stroke-width="0.123"/>
+<circle cx="18.000" cy="14.000" r="3.000" fill="none" stroke="#1F2A44" stroke-width="0.318"/>
+<circle cx="18.000" cy="114.000" r="0.600" fill="#E4572E" stroke="#E4572E" stroke-width="0.000"/>
+<text x="24.000" y="15.000" font-size="3.175" fill="#1F2A44" letter-spacing="0.318">会员空间平台</text>
+<text x="24.000" y="22.000" font-size="2.117" fill="#181C26" letter-spacing="0.339" fill-opacity="0.6">OPEN DAY · 2026</text>
+<line x1="18.000" y1="28.000" x2="46.000" y2="28.000" stroke="#E4572E" stroke-width="0.353"/>
+<rect x="92.000" y="22.000" width="100.000" height="44.000" fill="none" rx="2" stroke="#1F2A44" stroke-width="0.212"/>
+<text x="96.000" y="28.000" font-size="2.293" fill="#181C26" fill-opacity="0.55">收件人（占位）</text>
+<line x1="98.000" y1="37.000" x2="186.000" y2="37.000" stroke="#181C26" stroke-width="0.123" fill-opacity="0.3" stroke-opacity="0.3"/>
+<line x1="98.000" y1="46.000" x2="186.000" y2="46.000" stroke="#181C26" stroke-width="0.123" fill-opacity="0.3" stroke-opacity="0.3"/>
+<line x1="98.000" y1="55.000" x2="186.000" y2="55.000" stroke="#181C26" stroke-width="0.123" fill-opacity="0.3" stroke-opacity="0.3"/>
+<rect x="204.000" y="1.000" width="15.000" height="18.000" fill="none" stroke="#1F2A44" stroke-width="0.176"/>
+<text x="211.500" y="11.000" font-size="1.693" fill="#181C26" text-anchor="middle" fill-opacity="0.55">邮票位</text>
+<text x="18.000" y="80.000" font-size="2.293" fill="#181C26" fill-opacity="0.55">寄件人（占位）</text>
+<line x1="18.000" y1="85.000" x2="70.000" y2="85.000" stroke="#181C26" stroke-width="0.123" fill-opacity="0.3" stroke-opacity="0.3"/>
+<line x1="18.000" y1="90.500" x2="70.000" y2="90.500" stroke="#181C26" stroke-width="0.123" fill-opacity="0.3" stroke-opacity="0.3"/>
+<text x="18.000" y="96.000" font-size="1.764" fill="#181C26" fill-opacity="0.5">本信封为演示样例，地址与人物均为虚构。</text>
+<text x="220.000" y="96.000" font-size="1.940" fill="#181C26" letter-spacing="0.272" text-anchor="end" fill-opacity="0.5">OPEN DAY 2026</text>
+</svg>

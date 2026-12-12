@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <title>会员空间平台 · 上线开放日 / 竖版 1080×1920</title>
+  <desc>Editable variables: brand, event, tagline, date, venue, name, company,
+  agenda1_title ... agenda5_desc. Replace the text node content, keep the
+  attributes. Name auto-fit sizes 96/88/80/72, box 460px.</desc>
+  <defs>
+    <style type="text/css">
+      @font-face { font-family: "NotoSansSC"; font-weight: 400;
+        src: url("../../assets/fonts/NotoSansSC-Regular.ttf") format("truetype"); }
+      @font-face { font-family: "NotoSansSC"; font-weight: 700;
+        src: url("../../assets/fonts/NotoSansSC-Bold.ttf") format("truetype"); }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F2A44"/>
+      <stop offset="1" stop-color="#12192A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+<circle cx="930.0" cy="330.0" r="268.6" fill="none" stroke="#313A50" stroke-width="2.2"/>
+<circle cx="930.0" cy="330.0" r="226.3" fill="none" stroke="#3F4659" stroke-width="1.4"/>
+<circle cx="930.0" cy="330.0" r="180.3" fill="none" stroke="#333C51" stroke-width="8"/>
+<circle cx="930.0" cy="330.0" r="121.4" fill="none" stroke="#3F4659" stroke-width="1.4"/>
+<circle cx="930.0" cy="330.0" r="75.4" fill="none" stroke="#313A50" stroke-width="2.2"/>
+<path d="M 730.2 223.7 A 226.3 226.3 0 0 1 1108.3 190.7" fill="none" stroke="#E4572E" stroke-width="4"/>
+<circle cx="930.0" cy="330.0" r="121.4" fill="#2A344B"/>
+<circle cx="1158.2" cy="315.3" r="9.2" fill="#E4572E"/>
+<circle cx="654.0" cy="468.0" r="1.6" fill="#575C69"/>
+<circle cx="654.0" cy="484.6" r="1.6" fill="#575C69"/>
+<circle cx="654.0" cy="501.1" r="1.6" fill="#575C69"/>
+<circle cx="654.0" cy="517.7" r="1.6" fill="#575C69"/>
+<circle cx="670.6" cy="468.0" r="1.6" fill="#575C69"/>
+<circle cx="670.6" cy="484.6" r="1.6" fill="#575C69"/>
+<circle cx="670.6" cy="501.1" r="1.6" fill="#575C69"/>
+<circle cx="670.6" cy="517.7" r="1.6" fill="#575C69"/>
+<circle cx="687.1" cy="468.0" r="1.6" fill="#575C69"/>
+<circle cx="687.1" cy="484.6" r="1.6" fill="#575C69"/>
+<circle cx="687.1" cy="501.1" r="1.6" fill="#575C69"/>
+<circle cx="687.1" cy="517.7" r="1.6" fill="#575C69"/>
+<circle cx="703.7" cy="468.0" r="1.6" fill="#575C69"/>
+<circle cx="703.7" cy="484.6" r="1.6" fill="#575C69"/>
+<circle cx="703.7" cy="501.1" r="1.6" fill="#575C69"/>
+<circle cx="703.7" cy="517.7" r="1.6" fill="#575C69"/>
+<circle cx="720.2" cy="468.0" r="1.6" fill="#575C69"/>
+<circle cx="720.2" cy="484.6" r="1.6" fill="#575C69"/>
+<circle cx="720.2" cy="501.1" r="1.6" fill="#575C69"/>
+<circle cx="720.2" cy="517.7" r="1.6" fill="#575C69"/>
+<circle cx="86.0" cy="92.0" r="20.0" fill="none" stroke="#E8DCC8" stroke-width="2"/>
+<circle cx="86.0" cy="92.0" r="2.0" fill="#E4572E"/>
+<text x="118.0" y="100.0" font-family="NotoSansSC, sans-serif" font-size="26" font-weight="400" fill="#D8CEBD" text-anchor="start" letter-spacing="3.64">${brand}</text>
+<text x="1002.0" y="100.0" font-family="NotoSansSC, sans-serif" font-size="17" font-weight="400" fill="#7B7C81" text-anchor="end" letter-spacing="2.72">INVITATION · 2026</text>
+<text x="72.0" y="236.0" font-family="NotoSansSC, sans-serif" font-size="26" font-weight="400" fill="#C4BCB0" text-anchor="start" letter-spacing="3.64">OPEN DAY / 邀请函</text>
+<rect x="72.0" y="260.0" width="64.0" height="3.0" fill="#E4572E"/>
+<text x="70.0" y="396.0" font-family="NotoSansSC, sans-serif" font-size="112" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="1.12">${event}</text>
+<text x="74.0" y="462.0" font-family="NotoSansSC, sans-serif" font-size="38" font-weight="700" fill="#E4572E" text-anchor="start" letter-spacing="10.64">OPEN DAY</text>
+<text x="74.0" y="520.0" font-family="NotoSansSC, sans-serif" font-size="27" font-weight="400" fill="#A8A39E" text-anchor="start" letter-spacing="1.08">${tagline}</text>
+<line x1="72.0" y1="568.0" x2="566.0" y2="568.0" stroke="#4B5161" stroke-width="1"/>
+<rect x="72.0" y="660.0" width="3.0" height="88.0" fill="#E4572E"/>
+<text x="96.0" y="692.0" font-family="NotoSansSC, sans-serif" font-size="31" font-weight="400" fill="#E8DCC8" text-anchor="start" letter-spacing="0.62">${date}</text>
+<text x="96.0" y="732.0" font-family="NotoSansSC, sans-serif" font-size="24" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.48">${venue}</text>
+<text x="72.0" y="818.0" font-family="NotoSansSC, sans-serif" font-size="19" font-weight="400" fill="#E4572E" text-anchor="start" letter-spacing="3.42">AGENDA / 议程</text>
+<text x="72.0" y="854.0" font-family="NotoSansSC, sans-serif" font-size="17" font-weight="700" fill="#7B7C81" text-anchor="start" letter-spacing="1.36">01</text>
+<line x1="116.0" y1="834.0" x2="116.0" y2="892.0" stroke="#4F5564" stroke-width="1"/>
+<text x="136.0" y="852.0" font-family="NotoSansSC, sans-serif" font-size="33" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="0.66">${agenda1_title}</text>
+<text x="136.0" y="888.0" font-family="NotoSansSC, sans-serif" font-size="21" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.42">${agenda1_desc}</text>
+<text x="72.0" y="958.0" font-family="NotoSansSC, sans-serif" font-size="17" font-weight="700" fill="#7B7C81" text-anchor="start" letter-spacing="1.36">02</text>
+<line x1="116.0" y1="938.0" x2="116.0" y2="996.0" stroke="#4F5564" stroke-width="1"/>
+<text x="136.0" y="956.0" font-family="NotoSansSC, sans-serif" font-size="33" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="0.66">${agenda2_title}</text>
+<text x="136.0" y="992.0" font-family="NotoSansSC, sans-serif" font-size="21" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.42">${agenda2_desc}</text>
+<text x="72.0" y="1062.0" font-family="NotoSansSC, sans-serif" font-size="17" font-weight="700" fill="#7B7C81" text-anchor="start" letter-spacing="1.36">03</text>
+<line x1="116.0" y1="1042.0" x2="116.0" y2="1100.0" stroke="#4F5564" stroke-width="1"/>
+<text x="136.0" y="1060.0" font-family="NotoSansSC, sans-serif" font-size="33" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="0.66">${agenda3_title}</text>
+<text x="136.0" y="1096.0" font-family="NotoSansSC, sans-serif" font-size="21" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.42">${agenda3_desc}</text>
+<text x="72.0" y="1166.0" font-family="NotoSansSC, sans-serif" font-size="17" font-weight="700" fill="#7B7C81" text-anchor="start" letter-spacing="1.36">04</text>
+<line x1="116.0" y1="1146.0" x2="116.0" y2="1204.0" stroke="#4F5564" stroke-width="1"/>
+<text x="136.0" y="1164.0" font-family="NotoSansSC, sans-serif" font-size="33" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="0.66">${agenda4_title}</text>
+<text x="136.0" y="1200.0" font-family="NotoSansSC, sans-serif" font-size="21" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.42">${agenda4_desc}</text>
+<rect x="62.0" y="1290.0" width="956.0" height="280.0" rx="22" ry="22" fill="#E8DCC8"/>
+<rect x="62.0" y="1290.0" width="6.0" height="280.0" fill="#E4572E"/>
+<circle cx="902.0" cy="1432.0" r="72.0" fill="none" stroke="#797A7F" stroke-width="1.4"/>
+<circle cx="902.0" cy="1432.0" r="65.0" fill="none" stroke="#B0AAA3" stroke-width="0.8"/>
+<text x="902.0" y="1430.0" font-family="NotoSansSC, sans-serif" font-size="12" font-weight="400" fill="#797A7F" text-anchor="middle" letter-spacing="1.68">OPEN</text>
+<text x="902.0" y="1448.0" font-family="NotoSansSC, sans-serif" font-size="12" font-weight="400" fill="#797A7F" text-anchor="middle" letter-spacing="1.68">DAY</text>
+<text x="902.0" y="1470.0" font-family="NotoSansSC, sans-serif" font-size="11" font-weight="400" fill="#989593" text-anchor="middle" letter-spacing="1.10">2026</text>
+<text x="990.0" y="1324.0" font-family="NotoSansSC, sans-serif" font-size="15" font-weight="400" fill="#8E8C8D" text-anchor="end" letter-spacing="0.60">（虚构）演示</text>
+<text x="110.0" y="1338.0" font-family="NotoSansSC, sans-serif" font-size="16" font-weight="400" fill="#848386" text-anchor="start" letter-spacing="1.92">致 · INVITED GUEST</text>
+<text x="110.0" y="1440.0" font-family="NotoSansSC, sans-serif" font-size="72" font-weight="700" fill="#1F2A44" text-anchor="start" letter-spacing="1.44">${name}</text>
+<rect x="110.0" y="1460.0" width="46.0" height="3.0" fill="#E4572E"/>
+<text x="110.0" y="1516.0" font-family="NotoSansSC, sans-serif" font-size="40" font-weight="400" fill="#3D4558" text-anchor="start" letter-spacing="0.40">${company}</text>
+<text x="72.0" y="1676.0" font-family="NotoSansSC, sans-serif" font-size="34" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="0.68">扫码报名 · 预留席位</text>
+<text x="72.0" y="1716.0" font-family="NotoSansSC, sans-serif" font-size="21" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.42">报名截止 12 月 18 日 · 凭邀请函入场</text>
+<text x="72.0" y="1752.0" font-family="NotoSansSC, sans-serif" font-size="21" font-weight="400" fill="#A09C98" text-anchor="start" letter-spacing="0.42">席位有限，敬请回复确认</text>
+<rect x="792.0" y="1622.0" width="204.0" height="204.0" rx="8" ry="8" fill="#F6F0E4"/>
+<rect x="823.7" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1640.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1647.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="850.5" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1653.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="850.5" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1667.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1667.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1667.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1667.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1673.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1680.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1680.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1680.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1680.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1680.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1680.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1687.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="850.5" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1693.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1700.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="823.7" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="950.9" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1707.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="863.9" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1714.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="863.9" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1720.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="950.9" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1727.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="863.9" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1734.0" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="850.5" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="863.9" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1740.7" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1747.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="850.5" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="950.9" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1754.1" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1760.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1760.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1760.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1760.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="950.9" y="1760.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1760.8" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="823.7" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1767.5" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="823.7" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="970.9" y="1774.2" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="817.1" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="823.7" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="850.5" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="863.9" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="904.0" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1787.6" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="823.7" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="830.4" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="870.6" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="877.3" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="897.3" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="917.4" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="964.3" y="1794.3" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="823.7" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="837.1" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="843.8" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="857.2" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="884.0" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="890.7" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="910.7" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="924.1" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="937.5" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="944.2" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="957.6" y="1800.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1640.4" width="46.8" height="46.8" fill="#F6F0E4" stroke="#1F2A44" stroke-width="1.2"/>
+<rect x="817.1" y="1647.1" width="33.5" height="33.5" fill="#1F2A44"/>
+<rect x="823.7" y="1653.7" width="20.1" height="20.1" fill="#F6F0E4"/>
+<rect x="830.4" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="930.8" y="1640.4" width="46.8" height="46.8" fill="#F6F0E4" stroke="#1F2A44" stroke-width="1.2"/>
+<rect x="937.5" y="1647.1" width="33.5" height="33.5" fill="#1F2A44"/>
+<rect x="944.2" y="1653.7" width="20.1" height="20.1" fill="#F6F0E4"/>
+<rect x="950.9" y="1660.4" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="810.4" y="1760.8" width="46.8" height="46.8" fill="#F6F0E4" stroke="#1F2A44" stroke-width="1.2"/>
+<rect x="817.1" y="1767.5" width="33.5" height="33.5" fill="#1F2A44"/>
+<rect x="823.7" y="1774.2" width="20.1" height="20.1" fill="#F6F0E4"/>
+<rect x="830.4" y="1780.9" width="6.7" height="6.7" fill="#1F2A44"/>
+<rect x="806.3" y="1709.0" width="175.4" height="30.0" rx="6" ry="6" fill="#F6F0E4" stroke="#1F2A44" stroke-width="1"/>
+<text x="894.0" y="1729.0" font-family="NotoSansSC, sans-serif" font-size="15" font-weight="400" fill="#1F2A44" text-anchor="middle" letter-spacing="2.70">DEMO</text>
+<text x="894.0" y="1848.0" font-family="NotoSansSC, sans-serif" font-size="14" font-weight="400" fill="#9C9896" text-anchor="middle" letter-spacing="0.28">报名二维码占位</text>
+<text x="72.0" y="1884.0" font-family="NotoSansSC, sans-serif" font-size="14" font-weight="400" fill="#73757B" text-anchor="start" letter-spacing="0.28">本邀请函为演示样例，人物与企业均为虚构。</text>
+<text x="1008.0" y="1884.0" font-family="NotoSansSC, sans-serif" font-size="14" font-weight="400" fill="#73757B" text-anchor="end" letter-spacing="1.96">OPEN DAY 2026</text>
+</svg>

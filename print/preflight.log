@@ -1,0 +1,28 @@
+PREFLIGHT  ClawHunt 2699  print production check
+python tools/preflight.py -- pikepdf + pypdf, MM=72/25.4
+
+PREFLIGHT  print/card.pdf
+  page 1/2  MediaBox 303.00x216.00 mm  BleedBox 303.00x216.00 mm  TrimBox 297.00x210.00 mm  bleed 3.00/3.00/3.00/3.00 mm
+    color   CMYK ops k/K=16  RGB/gray ops=0  other ops=['BT', 'Do', 'ET', 'Q', 'S', 'T*', 'TL', 'Tf', 'Tj', 'Tm', 'c', 'cm', 'f*', 'l', 'm', 'n', 'q', 'w']
+    image   /FormXob.76fcb3a5b3da939d015cbb8f37ae043c  cs=/DeviceCMYK  3579x2551 px  placed 303.00x216.00 mm  effective 300.0/300.0 dpi  OK
+    fonts   2/2 embedded: /AAAAAA+NotoSansSC-Regular(/TrueType,embedded), /AAAAAA+NotoSansSC-Bold(/TrueType,embedded)
+    text    vector text operators=143  (not rasterised)
+    pypdf   MediaBox 303.00x216.00 mm  TrimBox 297.00x210.00 mm
+  page 2/2  MediaBox 303.00x216.00 mm  BleedBox 303.00x216.00 mm  TrimBox 297.00x210.00 mm  bleed 3.00/3.00/3.00/3.00 mm
+    color   CMYK ops k/K=37  RGB/gray ops=0  other ops=['B*', 'BT', 'Do', 'ET', 'Q', 'S', 'T*', 'TL', 'Tf', 'Tj', 'Tm', 'c', 'cm', 'f*', 'h', 'l', 'm', 'n', 'q', 're', 'w']
+    image   /FormXob.f39951bb927ecd8640dd06c69aa5a60d  cs=/DeviceCMYK  3579x2551 px  placed 303.00x216.00 mm  effective 300.0/300.0 dpi  OK
+    fonts   2/2 embedded: /AAAAAA+NotoSansSC-Regular(/TrueType,embedded), /AAAAAA+NotoSansSC-Bold(/TrueType,embedded)
+    text    vector text operators=369  (not rasterised)
+    pypdf   MediaBox 303.00x216.00 mm  TrimBox 297.00x210.00 mm
+  RESULT  OK
+
+PREFLIGHT  print/envelope.pdf
+  page 1/1  MediaBox 226.00x116.00 mm  BleedBox 226.00x116.00 mm  TrimBox 220.00x110.00 mm  bleed 3.00/3.00/3.00/3.00 mm
+    color   CMYK ops k/K=14  RGB/gray ops=0  other ops=['BT', 'Do', 'ET', 'Q', 'S', 'T*', 'TL', 'Tf', 'Tj', 'Tm', 'c', 'cm', 'd', 'f*', 'h', 'l', 'm', 'n', 'q', 're', 'w']
+    image   /FormXob.935e382fb2d7721a2f16e1ffee8a0cc8  cs=/DeviceCMYK  2669x1370 px  placed 226.00x116.00 mm  effective 300.0/300.0 dpi  OK
+    fonts   1/1 embedded: /AAAAAA+NotoSansSC-Regular(/TrueType,embedded)
+    text    vector text operators=70  (not rasterised)
+    pypdf   MediaBox 226.00x116.00 mm  TrimBox 220.00x110.00 mm
+  RESULT  OK
+
+PREFLIGHT_OK
