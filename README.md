@@ -7,7 +7,7 @@ ClawHunt 订单 2699 交付仓库。所有人物、企业、地址与活动信�
 | 目录 | 内容 |
 |---|---|
 | `invite/tpl/` | 竖版 1080 × 1920、长图 1080 × 3200 的可编辑 SVG 模板（含变量占位） |
-| `invite/out/png/` | 20 张个性化邀请函 PNG，2160 × 3840（2x），`invite-001-…` 至 `invite-020-…` |
+| `invite/out/png/` | 20 张个性化邀请函 PNG，**1080 × 1920（需求指定单图尺寸）**，`invite-001-…` 至 `invite-020-…`；另有 `invite/out/png@2x/` 供高清屏选用 |
 | `invite/data/guests.csv` | 20 条虚构名单；姓名均以 `（虚构）` 结尾，企业均以 `示例` 开头 |
 | `invite/fit-report.json` | 每张的姓名/企业、字号档、bbox、溢出与换行断言 |
 | `print/card.pdf` | 对折卡 2 页：外页 303 × 216 mm（Trim 297 × 210），内页同尺寸 |
@@ -40,10 +40,10 @@ python -m venv .venv
 ## 一条命令重出 20 张 PNG
 
 ```powershell
-.\.venv\Scripts\python.exe invite\build_invites.py --csv invite\data\guests.csv --out invite\out\png --report invite\fit-report.json --scale 2 --ss 2 --preview-dir invite\out\preview
+.\.venv\Scripts\python.exe invite\build_invites.py --csv invite\data\guests.csv --out invite\out\png --report invite\fit-report.json --scale 1 --ss 2 --preview-dir invite\out\preview
 ```
 
-- 输出 20 张 2160 × 3840 PNG、`invite/fit-report.json` 与两张 1x 预览。
+- 输出 20 张 1080 × 1920 PNG（`--scale 1`，需求指定尺寸；`--scale 2` 可出 2160×3840 高清版）、`invite/fit-report.json` 与两张 1x 预览。
 - 默认从 CSV 读取名单；姓名自动降档 96/88/80/72，企业自动降档 48/44/40/36。
 - 2 字样例为 `invite-002-2char.png`（96 px / bbox 193.92），6 字样例为 `invite-020-6char.png`（72 px / bbox 439.20）。
 - 单次全量构建约 57 秒（本机）。
@@ -80,7 +80,7 @@ python -m venv .venv
 
 | 组 | 关键断言 | 期望输出 |
 |---|---|---|
-| AC1 | 20 张 PNG、2160 × 3840；姓名/企业各去重 20；姓名带 `（虚构）`，企业以 `示例` 开头 | `AC1 PNG count == 20`、`AC1 20 unique names`、`VERIFY_OK  AC1` |
+| AC1 | 20 张 PNG、1080 × 1920；姓名/企业各去重 20；姓名带 `（虚构）`，企业以 `示例` 开头 | `AC1 PNG count == 20`、`AC1 20 unique names`、`VERIFY_OK  AC1` |
 | AC2 | 全部 bbox ≤ 460、wrap=false、truncated=false；2 字 96 px / ~193.92，6 字 72 px / ~439.20 | `AC2 max bbox <= 460  447.04`、`AC2 6char bbox ~439.2  439.2`、`VERIFY_OK  AC2` |
 | AC3 | 3 页全 DeviceCMYK、0 个 RGB/灰度操作；3 mm 出血；300 dpi；字体嵌入；截图可读；日志末行 PREFLIGHT_OK | `AC3 3 pages with RGB/gray ops=0  3`、`AC3 effective dpi 300 on 3 pages  3`、`PREFLIGHT_OK`、`VERIFY_OK  AC3` |
 | AC4 | 词表 0 命中、无手机号；20/20 姓名/企业合规；信封只有占位框；仓库根无内部文件 | `AC4 wordlist hits == 0  scanned=20 hits=[]`、`VERIFY_OK  AC4` |

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """One-command acceptance check for ClawHunt 2699.
 
-AC1  twenty 2160 x 3840 PNGs; 20 unique names and companies from guests.csv
+AC1  twenty 1080 x 1920 PNGs (spec size); 20 unique names and companies from guests.csv
 AC2  every name bbox <= 460 px, wrap=false; 2-char 96 px / 6-char 72 px samples
 AC3  real preflight: DeviceCMYK, 3 mm bleed, 300 dpi, embedded fonts, screenshot
 AC4  fictional-data scan: wordlist hits 0, name suffix, company prefix, envelope
@@ -91,7 +91,7 @@ def check_ac1():
     for p in pngs:
         try:
             with Image.open(p) as im:
-                ok(im.size == (2160, 3840), "AC1 PNG size 2160x3840 " + p.name,
+                ok(im.size == (1080, 1920), "AC1 PNG size 1080x1920 " + p.name,
                    str(im.size))
                 ok(im.format == "PNG", "AC1 PNG format " + p.name, str(im.format))
         except Exception as exc:
@@ -327,7 +327,7 @@ def main():
                     help="run only one acceptance group")
     args = ap.parse_args()
     sections = [
-        ("AC1", "twenty 2160x3840 PNGs, unique fictional guests", check_ac1),
+        ("AC1", "twenty 1080x1920 PNGs, unique fictional guests", check_ac1),
         ("AC2", "name bbox/wrap and 2/6-char samples", check_ac2),
         ("AC3", "preflight: CMYK, bleed, dpi, fonts, screenshot", check_ac3),
         ("AC4", "fictional-data / placeholder scan", check_ac4),

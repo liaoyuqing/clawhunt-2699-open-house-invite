@@ -76,7 +76,7 @@ def main(argv=None):
     ap.add_argument("--csv", default=str(DEFAULT_CSV))
     ap.add_argument("--out", default=str(DEFAULT_OUT))
     ap.add_argument("--report", default=str(DEFAULT_REPORT))
-    ap.add_argument("--scale", type=int, default=2, help="output scale (2 = 2160x3840)")
+    ap.add_argument("--scale", type=int, default=1, help="output scale (1 = 1080x1920, spec size; 2 = 2160x3840)")
     ap.add_argument("--ss", type=int, default=2, help="supersampling factor")
     ap.add_argument("--preview-dir", default=None,
                     help="also render 1x vertical + long previews here")
