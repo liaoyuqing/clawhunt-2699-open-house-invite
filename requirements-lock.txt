@@ -1,0 +1,6 @@
+# 锁定版本（与交付实测环境一致：Windows / Python 3.11.9）
+# 用途：pip install -r requirements-lock.txt 得到与交付产物逐字节一致的构建环境。
+Pillow==13.0.0
+reportlab==4.5.1
+pikepdf==10.18.4
+pypdf==6.21.4

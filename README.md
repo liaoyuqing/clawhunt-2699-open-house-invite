@@ -29,6 +29,14 @@ python -m venv .venv
 
 依赖：Pillow、reportlab、pikepdf、pypdf（见 `requirements.txt`）。
 
+**逐字节可复现**请用锁定版本（交付实测环境即此组合）：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+```
+
+`requirements-lock.txt`：Pillow 13.0.0 / reportlab 4.5.1 / pikepdf 10.18.4 / pypdf 6.21.4。PNG 全部由 Pillow 直接绘制并写出（不依赖 ImageMagick、cairo、Ghostscript 等外部二进制），压缩与过滤参数在代码中固定，因此同版本环境下 20 张 PNG 逐字节一致；PDF 因内嵌创建时间不同会有 1–3 字节差异，内容与页面参数一致。
+
 ## 一条命令重出 20 张 PNG
 
 ```powershell
